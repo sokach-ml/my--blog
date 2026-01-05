@@ -1,0 +1,252 @@
+/* src/components/Header/index.css */
+.header-placeholder {
+  height: 70px;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  z-index: 1000;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.logo a {
+  background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-link {
+  color: #4a5568;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-link:hover {
+  color: #2d3748;
+  background-color: #f7fafc;
+}
+
+.nav-link .anticon {
+  font-size: 14px;
+}
+
+.write-btn {
+  background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%);
+  color: white !important;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  margin-right: 10px;
+}
+
+.write-btn:hover {
+  background: linear-gradient(135deg, #3a0ca3 0%, #4361ee 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(67, 97, 238, 0.2);
+}
+
+.login-btn {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white !important;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.login-btn:hover {
+  background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+/* 用户信息区域 */
+.user-area {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-left: 10px;
+  border-left: 1px solid #e2e8f0;
+}
+
+.about-trigger {
+  color: #4a5568;
+  font-weight: 500;
+  font-size: 15px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.about-trigger:hover {
+  color: #4361ee;
+  background-color: #f7fafc;
+}
+
+.about-trigger .anticon {
+  font-size: 14px;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.user-profile:hover {
+  background-color: #f7fafc;
+}
+
+.user-avatar {
+  background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%) !important;
+  font-weight: 600 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: transform 0.3s ease !important;
+}
+
+.user-profile:hover .user-avatar {
+  transform: scale(1.1);
+}
+
+.user-name {
+  font-weight: 500;
+  color: #2d3748;
+  font-size: 14px;
+  max-width: 80px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.logout-btn {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  color: #64748b;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-left: 5px;
+}
+
+.logout-btn:hover {
+  background: #fee2e2;
+  border-color: #fecaca;
+  color: #dc2626;
+}
+
+/* 移动端适配 */
+@media (max-width: 768px) {
+  .header-placeholder {
+    height: 60px;
+  }
+  
+  .header-content {
+    height: 60px;
+  }
+  
+  .logo {
+    font-size: 24px;
+  }
+  
+  .nav {
+    gap: 10px;
+  }
+  
+  .nav-link {
+    font-size: 14px;
+    padding: 6px 8px;
+  }
+  
+  .nav-link span {
+    display: none;
+  }
+  
+  .nav-link .anticon {
+    font-size: 16px;
+  }
+  
+  .write-btn,
+  .login-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+    margin-right: 5px;
+  }
+  
+  .about-trigger span {
+    display: none;
+  }
+  
+  .about-trigger {
+    padding: 6px 8px;
+  }
+  
+  .user-area {
+    gap: 8px;
+  }
+  
+  .user-name {
+    display: none;
+  }
+  
+  .user-profile {
+    padding: 4px 8px;
+  }
+  
+  .logout-btn {
+    padding: 4px 8px;
+    font-size: 12px;
+    margin-left: 0;
+  }
+}

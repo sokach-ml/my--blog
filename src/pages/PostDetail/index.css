@@ -1,0 +1,326 @@
+/* src/pages/PostDetail/index.css */
+.post-detail {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding-top: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 阅读进度条 */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #1890ff, #722ed1);
+  z-index: 1000;
+  transition: width 0.2s ease;
+}
+
+/* 浮动操作按钮 */
+.floating-actions {
+  position: fixed;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 999;
+}
+
+.floating-actions .ant-btn {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.floating-actions .ant-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* 作者操作栏 */
+.author-actions {
+  background: linear-gradient(135deg, #e3f2fd, #f3e5f5);
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  border-left: 4px solid #1890ff;
+}
+
+/* 文章内容 */
+.post-content {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.post-content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #1890ff, #722ed1);
+}
+
+/* 文章头部 */
+.post-header {
+  margin-bottom: 32px;
+}
+
+.post-category-tag {
+  margin-bottom: 16px;
+}
+
+.category-tag {
+  font-size: 14px;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.post-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 16px 0;
+  color: #1a1a1a;
+  position: relative;
+  padding-bottom: 16px;
+}
+
+.post-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #1890ff, #722ed1);
+  border-radius: 2px;
+}
+
+.post-meta {
+  margin: 24px 0;
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #666;
+  font-size: 14px;
+}
+
+.meta-item .anticon {
+  color: #999;
+}
+
+.post-tags {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tags-icon {
+  color: #999;
+  font-size: 16px;
+}
+
+/* 文章正文 */
+.post-body {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #333;
+}
+
+.content-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.content-text {
+  margin-bottom: 32px;
+}
+
+.paragraph {
+  margin-bottom: 1.5em;
+  text-align: justify;
+}
+
+.paragraph:first-child {
+  font-size: 18px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* 文章页脚 */
+.post-footer {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid #eee;
+}
+
+.footer-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* 相关文章 */
+.related-posts {
+  margin-top: 60px;
+}
+
+.related-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.related-card {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.related-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  border-color: #1890ff;
+}
+
+.related-card h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  color: #1890ff;
+}
+
+.related-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.related-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #999;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* 加载状态 */
+.post-detail-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #1890ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* 文章未找到 */
+.post-not-found {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.post-not-found h2 {
+  font-size: 2rem;
+  color: #ff4d4f;
+  margin-bottom: 24px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+  
+  .post-content {
+    padding: 24px;
+  }
+  
+  .post-title {
+    font-size: 2rem;
+  }
+  
+  .floating-actions {
+    right: 16px;
+    bottom: 16px;
+    top: auto;
+    transform: none;
+    flex-direction: row;
+  }
+  
+  .floating-actions .ant-btn {
+    width: 44px;
+    height: 44px;
+  }
+  
+  .author-actions {
+    padding: 12px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .post-title {
+    font-size: 1.6rem;
+  }
+  
+  .related-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .footer-actions .ant-btn {
+    width: 100%;
+  }
+}

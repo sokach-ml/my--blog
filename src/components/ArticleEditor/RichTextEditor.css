@@ -1,0 +1,93 @@
+/* src/components/ArticleEditor/RichTextEditor.css */
+.rich-text-editor {
+  background: #fff;
+  border-radius: 8px;
+}
+
+.editor-section {
+  margin-bottom: 20px;
+}
+
+.editor-section .ant-card-head {
+  background: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+
+.form-row .ant-form-item {
+  margin-bottom: 16px;
+}
+
+.tags-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.current-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-input-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tag-input-tip {
+  color: #666;
+  font-size: 12px;
+}
+
+.common-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.common-tags-label {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.common-tag {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.common-tag:hover {
+  background: #3b82f6;
+  color: white;
+}
+
+.content-section .ant-card-body {
+  padding: 16px;
+}
+
+.editor-tips {
+  margin-top: 12px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #666;
+}
+
+.editor-tips p {
+  margin: 4px 0;
+}
+
+.editor-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f0;
+  margin-top: 20px;
+}

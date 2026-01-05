@@ -1,0 +1,122 @@
+.archive-container {
+  padding: 40px 0;
+}
+
+.archive-container h1 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.archive-content {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 40px;
+}
+
+.archive-list h2 {
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.archive-year {
+  margin-bottom: 30px;
+}
+
+.archive-year h3 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #007bff;
+}
+
+.archive-month {
+  margin-bottom: 20px;
+  padding-left: 20px;
+}
+
+.archive-month h4 {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.archive-month ul {
+  list-style: none;
+}
+
+.archive-month li {
+  margin-bottom: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.archive-month a {
+  color: #333;
+  text-decoration: none;
+  flex: 1;
+}
+
+.archive-month a:hover {
+  color: #007bff;
+}
+
+.post-date {
+  color: #888;
+  font-size: 14px;
+}
+
+.archive-sidebar {
+  margin-top: 50px;
+}
+
+.sidebar-widget {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.sidebar-widget h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.sidebar-widget ul {
+  list-style: none;
+}
+
+.sidebar-widget li {
+  margin-bottom: 8px;
+}
+
+.sidebar-widget a {
+  color: #555;
+  text-decoration: none;
+}
+
+.sidebar-widget a:hover {
+  color: #007bff;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  background: #e9ecef;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #495057;
+  cursor: pointer;
+}
+
+.tag:hover {
+  background: #dee2e6;
+}

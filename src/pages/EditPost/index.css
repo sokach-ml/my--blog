@@ -1,0 +1,75 @@
+/* src/pages/EditPost/index.css */
+.edit-post {
+  min-height: 100vh;
+  background: #f8f9fa;
+  padding: 20px 0;
+}
+
+.edit-header {
+  background: white;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.editor-card {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+  border: none;
+}
+
+.edit-tips {
+  background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+.edit-tips h3 {
+  color: white;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.edit-tips ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.edit-tips li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  color: #666;
+}
+
+.loading-container p {
+  margin-top: 16px;
+  color: #999;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .edit-post {
+    padding: 10px 0;
+  }
+  
+  .edit-header {
+    padding: 15px;
+  }
+  
+  .edit-tips {
+    margin-top: 20px;
+  }
+}

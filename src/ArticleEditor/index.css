@@ -1,0 +1,85 @@
+/* src/components/ArticleEditor/RichTextEditor.css */
+.rich-text-editor {
+  background: #fff;
+  border-radius: 8px;
+}
+
+.editor-section {
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+
+.form-row .ant-form-item {
+  margin-bottom: 16px;
+}
+
+.tags-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.current-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-input-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.common-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.common-tags-label {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.quill-wrapper {
+  position: relative;
+  min-height: 400px;
+}
+
+.quill-editor {
+  height: 400px;
+}
+
+.preview-content {
+  padding: 20px;
+  min-height: 400px;
+}
+
+.modal-preview {
+  line-height: 1.8;
+}
+
+.modal-preview h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+.modal-preview h2 {
+  font-size: 1.5em;
+  margin: 0.75em 0;
+}
+
+.modal-preview p {
+  margin: 1em 0;
+}
+
+.editor-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 20px;
+}
